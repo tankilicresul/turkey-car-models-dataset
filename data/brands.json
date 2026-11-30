@@ -29,7 +29,7 @@
     "slug": "aston-martin",
     "category": "supercar",
     "country": "İngiltere",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/aston-martin-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/aston-martin.png"
   },
   {
     "id": "eaeb6d3d-a1af-4a93-88eb-2dd5f66c9e95",
@@ -37,7 +37,7 @@
     "slug": "audi",
     "category": "luxury",
     "country": "Almanya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/audi-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/audi.png"
   },
   {
     "id": "003816aa-6d52-4f0f-b51b-6280d8965739",
@@ -45,7 +45,7 @@
     "slug": "bentley",
     "category": "luxury",
     "country": "İngiltere",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/bentley-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/bentley.png"
   },
   {
     "id": "b34c5a1b-8c5b-4cda-a6c5-f2a21b65d40d",
@@ -53,7 +53,7 @@
     "slug": "bmw",
     "category": "luxury",
     "country": "Almanya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/bmw-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/bmw.png"
   },
   {
     "id": "e81f40ec-8592-4954-b877-5e65206a3745",
@@ -117,7 +117,7 @@
     "slug": "citroen",
     "category": "standard",
     "country": "Fransa",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/citroen-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/citroen.png"
   },
   {
     "id": "eebf4e74-8a80-4904-892b-4fa5dfec51b1",
@@ -125,7 +125,7 @@
     "slug": "cupra",
     "category": "premium",
     "country": "İspanya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/cupra-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/cupra.png"
   },
   {
     "id": "aea7a2a5-5dbf-44d0-9710-0cd9d5f7eb29",
@@ -133,7 +133,7 @@
     "slug": "dacia",
     "category": "standard",
     "country": "Romanya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/dacia-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/dacia.png"
   },
   {
     "id": "3bd7bd4d-e405-450b-8002-3b37cb145b36",
@@ -165,7 +165,7 @@
     "slug": "ds-automobiles",
     "category": "premium",
     "country": "Fransa",
-    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/ds-automobiles.png"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/ds.png"
   },
   {
     "id": "5081f41e-1651-4c87-9dd4-86727b339520",
@@ -181,7 +181,7 @@
     "slug": "ferrari",
     "category": "supercar",
     "country": "İtalya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/ferrari-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/ferrari.png"
   },
   {
     "id": "2168ac2b-0206-4f83-8150-1c4aca8b4ce3",
@@ -189,7 +189,7 @@
     "slug": "fiat",
     "category": "standard",
     "country": "İtalya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/fiat-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/fiat.png"
   },
   {
     "id": "c2afc0ae-ce8a-45b3-ac45-e4c8236ccab8",
@@ -197,7 +197,7 @@
     "slug": "ford",
     "category": "standard",
     "country": "ABD",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/ford-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/ford.png"
   },
   {
     "id": "13e0517c-1733-4c03-9213-b5c7b4fda6b6",
@@ -237,7 +237,7 @@
     "slug": "gwm",
     "category": "standard",
     "country": "Çin",
-    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/gwm.png"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/great-wall.png"
   },
   {
     "id": "aa48d030-4df7-4c31-8a78-87b6e9c00b0f",
@@ -245,7 +245,7 @@
     "slug": "honda",
     "category": "standard",
     "country": "Japonya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/honda-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/honda.png"
   },
   {
     "id": "32e0deba-9a1a-5778-92f2-11113f7fb6bd",
@@ -261,7 +261,7 @@
     "slug": "hyundai",
     "category": "standard",
     "country": "Güney Kore",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/hyundai-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/hyundai.png"
   },
   {
     "id": "8f4c3c5f-72db-5446-8396-ada7a53b5744",
@@ -301,7 +301,7 @@
     "slug": "jaguar",
     "category": "luxury",
     "country": "İngiltere",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/jaguar-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/jaguar.png"
   },
   {
     "id": "27372e3c-a927-4c14-88ea-a49f902af8fe",
@@ -309,7 +309,7 @@
     "slug": "jeep",
     "category": "premium",
     "country": "ABD",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/jeep-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/jeep.png"
   },
   {
     "id": "4d331174-62f2-4a89-93fb-e90c674a6270",
@@ -325,7 +325,7 @@
     "slug": "karsan",
     "category": "standard",
     "country": "Türkiye",
-    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/karsan.png"
+    "logo_url": "https://cdn.jsdelivr.net/gh/tankilicresul/turkey-car-models-dataset@main/logos/karsan.svg"
   },
   {
     "id": "dce6a5fa-ecd1-4ce7-b7d0-779d22e1fe23",
@@ -333,7 +333,7 @@
     "slug": "kia",
     "category": "standard",
     "country": "Güney Kore",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/kia-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/kia.png"
   },
   {
     "id": "f4b4f160-8a21-46cb-beec-dd3e66bcb0f2",
@@ -357,7 +357,7 @@
     "slug": "lamborghini",
     "category": "supercar",
     "country": "İtalya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/lamborghini-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/lamborghini.png"
   },
   {
     "id": "fff63295-1bdc-4063-b829-87760655fd6c",
@@ -373,7 +373,7 @@
     "slug": "land-rover",
     "category": "luxury",
     "country": "İngiltere",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/land-rover-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/land-rover.png"
   },
   {
     "id": "118c4b7c-1d07-4f1d-8add-b882b0cf05a5",
@@ -389,7 +389,7 @@
     "slug": "lexus",
     "category": "luxury",
     "country": "Japonya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/lexus-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/lexus.png"
   },
   {
     "id": "65c91327-8d50-47dc-af86-f312f11a4e52",
@@ -421,7 +421,7 @@
     "slug": "maserati",
     "category": "luxury",
     "country": "İtalya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/maserati-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/maserati.png"
   },
   {
     "id": "856541c3-70de-4d5c-966e-c7582f58713a",
@@ -445,7 +445,7 @@
     "slug": "mazda",
     "category": "standard",
     "country": "Japonya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/mazda-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/mazda.png"
   },
   {
     "id": "299c96ac-7e18-49d0-a4e8-88b4d2bb040e",
@@ -461,7 +461,7 @@
     "slug": "mercedes-benz",
     "category": "luxury",
     "country": "Almanya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/mercedes-benz-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/mercedes-benz.png"
   },
   {
     "id": "763c201a-d17a-4cce-8070-55b39bfe8f22",
@@ -485,7 +485,7 @@
     "slug": "mini",
     "category": "premium",
     "country": "İngiltere",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/mini-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/mini.png"
   },
   {
     "id": "11f05e14-805f-4fb6-bdc2-0abb850d6c64",
@@ -493,7 +493,7 @@
     "slug": "mitsubishi",
     "category": "standard",
     "country": "Japonya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/mitsubishi-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/mitsubishi.png"
   },
   {
     "id": "52c5ea5f-0b46-441f-a9b9-e125a18e0b07",
@@ -517,7 +517,7 @@
     "slug": "nissan",
     "category": "standard",
     "country": "Japonya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/nissan-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/nissan.png"
   },
   {
     "id": "e1cbdb25-a893-4d24-9971-08eee9944074",
@@ -541,7 +541,7 @@
     "slug": "opel",
     "category": "standard",
     "country": "Almanya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/opel-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/opel.png"
   },
   {
     "id": "0d8ca47a-54af-49d9-a5d0-607a2a5dd701",
@@ -557,7 +557,7 @@
     "slug": "peugeot",
     "category": "standard",
     "country": "Fransa",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/peugeot-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/peugeot.png"
   },
   {
     "id": "681c58f3-6004-435d-8eb6-b8fe9e804afb",
@@ -589,7 +589,7 @@
     "slug": "porsche",
     "category": "supercar",
     "country": "Almanya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/porsche-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/porsche.png"
   },
   {
     "id": "e9174447-a9c4-4d9a-adea-4559a88c9134",
@@ -613,7 +613,7 @@
     "slug": "renault",
     "category": "standard",
     "country": "Fransa",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/renault-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/renault.png"
   },
   {
     "id": "728faccf-f624-42df-98fa-8bcc82371cbd",
@@ -653,7 +653,7 @@
     "slug": "seat",
     "category": "standard",
     "country": "İspanya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/seat-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/seat.png"
   },
   {
     "id": "e1ee7b83-601d-5bd7-8a4c-c9225a166f76",
@@ -661,7 +661,7 @@
     "slug": "seres",
     "category": "standard",
     "country": "Çin",
-    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/seres.png"
+    "logo_url": null
   },
   {
     "id": "ca6a2c8f-702a-440f-8390-0d1b2ddb3b9c",
@@ -669,7 +669,7 @@
     "slug": "skoda",
     "category": "standard",
     "country": "Çekya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/skoda-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/skoda.png"
   },
   {
     "id": "50edfc0e-bd1c-53b3-be2f-fc71629e6312",
@@ -677,7 +677,7 @@
     "slug": "skywell",
     "category": "standard",
     "country": "Çin",
-    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/skywell.png"
+    "logo_url": null
   },
   {
     "id": "4edfcaf9-1a3e-448e-bfe5-ecf4c3d4ca2c",
@@ -701,7 +701,7 @@
     "slug": "subaru",
     "category": "standard",
     "country": "Japonya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/subaru-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/subaru.png"
   },
   {
     "id": "13969807-d937-4573-ad59-d1796d1de016",
@@ -709,7 +709,7 @@
     "slug": "suzuki",
     "category": "standard",
     "country": "Japonya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/suzuki-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/suzuki.png"
   },
   {
     "id": "15dff738-52e6-5baa-8172-f63d63cba080",
@@ -717,7 +717,7 @@
     "slug": "swm",
     "category": "standard",
     "country": "Çin",
-    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/swm.png"
+    "logo_url": null
   },
   {
     "id": "b67e0b8b-3777-45b6-9d9b-30553c5c354f",
@@ -733,7 +733,7 @@
     "slug": "tesla",
     "category": "premium",
     "country": "ABD",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/tesla-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/tesla.png"
   },
   {
     "id": "114080fe-de89-4817-8019-0170e87e1d56",
@@ -741,7 +741,7 @@
     "slug": "tofas",
     "category": "standard",
     "country": "Türkiye",
-    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/tofas.png"
+    "logo_url": "https://cdn.jsdelivr.net/gh/tankilicresul/turkey-car-models-dataset@main/logos/tofas.svg"
   },
   {
     "id": "441afc11-7a1b-4cc7-b454-6da709f5ed02",
@@ -749,7 +749,7 @@
     "slug": "togg",
     "category": "standard",
     "country": "Türkiye",
-    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/togg.png"
+    "logo_url": "https://cdn.jsdelivr.net/gh/tankilicresul/turkey-car-models-dataset@main/logos/togg.svg"
   },
   {
     "id": "c6d60903-3c67-47a7-a5b3-b9404c2b17f9",
@@ -757,7 +757,7 @@
     "slug": "toyota",
     "category": "standard",
     "country": "Japonya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/toyota-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/toyota.png"
   },
   {
     "id": "e9e10efd-9b34-435c-b5bc-af0f51739fd6",
@@ -773,7 +773,7 @@
     "slug": "volkswagen",
     "category": "standard",
     "country": "Almanya",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/volkswagen-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/volkswagen.png"
   },
   {
     "id": "e9283832-a1f9-4892-b74f-34352519b682",
@@ -781,7 +781,7 @@
     "slug": "volvo",
     "category": "premium",
     "country": "İsveç",
-    "logo_url": "https://s1.cdn.autoevolution.com/images/producers/volvo-sm.jpg"
+    "logo_url": "https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@master/logos/optimized/volvo.png"
   },
   {
     "id": "382f0049-4255-5257-bb10-a0d5af594b01",

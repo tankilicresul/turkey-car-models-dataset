@@ -1246,13 +1246,6 @@
     "model_name": "A8 L"
   },
   {
-    "id": "1d96336c-ba0a-4754-b935-e23a853538a5",
-    "brand_id": "eaeb6d3d-a1af-4a93-88eb-2dd5f66c9e95",
-    "brand_name": "Audi",
-    "brand_slug": "audi",
-    "model_name": "Audu S5"
-  },
-  {
     "id": "8528b06a-d7a8-4508-a60d-11ea3ba49df4",
     "brand_id": "eaeb6d3d-a1af-4a93-88eb-2dd5f66c9e95",
     "brand_name": "Audi",
@@ -1461,13 +1454,6 @@
     "brand_name": "Audi",
     "brand_slug": "audi",
     "model_name": "RS Q8"
-  },
-  {
-    "id": "bbe3b585-9b8d-4b48-bece-76ae61a2d226",
-    "brand_id": "eaeb6d3d-a1af-4a93-88eb-2dd5f66c9e95",
-    "brand_name": "Audi",
-    "brand_slug": "audi",
-    "model_name": "RS3"
   },
   {
     "id": "b07d0149-d5e8-4d78-994c-6756b7e3630c",
@@ -1747,7 +1733,7 @@
     "brand_id": "003816aa-6d52-4f0f-b51b-6280d8965739",
     "brand_name": "Bentley",
     "brand_slug": "bentley",
-    "model_name": "BENTAYGA"
+    "model_name": "Bentayga"
   },
   {
     "id": "c9e30266-0262-44c4-9054-87e3cd8f3a57",
@@ -2506,13 +2492,6 @@
     "model_name": "X6 M Competition"
   },
   {
-    "id": "c72217fb-24e4-465a-b689-1bfe7aceabf6",
-    "brand_id": "b34c5a1b-8c5b-4cda-a6c5-f2a21b65d40d",
-    "brand_name": "BMW",
-    "brand_slug": "bmw",
-    "model_name": "X6M"
-  },
-  {
     "id": "e11c284e-eb54-4935-bb38-3d4b0f7cc838",
     "brand_id": "b34c5a1b-8c5b-4cda-a6c5-f2a21b65d40d",
     "brand_name": "BMW",
@@ -2877,6 +2856,13 @@
     "model_name": "Seal U EV"
   },
   {
+    "id": "0412758e-64ac-5ce2-b81f-bb4e78020560",
+    "brand_id": "d5cc0b83-369e-40dd-9562-565b8557a169",
+    "brand_name": "BYD",
+    "brand_slug": "byd",
+    "model_name": "Sealion 7"
+  },
+  {
     "id": "b2642fa5-7753-47a7-9120-6547b0188f85",
     "brand_id": "d5cc0b83-369e-40dd-9562-565b8557a169",
     "brand_name": "BYD",
@@ -3176,20 +3162,6 @@
     "brand_name": "Chery",
     "brand_slug": "chery",
     "model_name": "FX"
-  },
-  {
-    "id": "d6e621e9-906b-4a19-9f70-5d7950641646",
-    "brand_id": "1f4d74ea-bd58-4740-9d6d-54619f65132f",
-    "brand_name": "Chery",
-    "brand_slug": "chery",
-    "model_name": "Omoda 5"
-  },
-  {
-    "id": "c2dbe439-377b-572b-b1fc-b12017cead13",
-    "brand_id": "1f4d74ea-bd58-4740-9d6d-54619f65132f",
-    "brand_name": "Chery",
-    "brand_slug": "chery",
-    "model_name": "Omoda 5 Pro"
   },
   {
     "id": "8be6719b-3949-453b-a22e-10a02404790d",
@@ -4246,14 +4218,14 @@
     "brand_id": "36f1b599-caad-4110-815c-0bc9539572ec",
     "brand_name": "Chrysler",
     "brand_slug": "chrysler",
-    "model_name": "EXECUTIVE"
+    "model_name": "Executive"
   },
   {
     "id": "9c46ffe5-ccc0-4394-bb2b-cb8e57f3e70c",
     "brand_id": "36f1b599-caad-4110-815c-0bc9539572ec",
     "brand_name": "Chrysler",
     "brand_slug": "chrysler",
-    "model_name": "FIFTH AVENUE"
+    "model_name": "Fifth Avenue"
   },
   {
     "id": "a6308959-b5fb-4816-b79a-49da91ee1ecd",
@@ -4323,7 +4295,7 @@
     "brand_id": "36f1b599-caad-4110-815c-0bc9539572ec",
     "brand_name": "Chrysler",
     "brand_slug": "chrysler",
-    "model_name": "NEWPORT"
+    "model_name": "Newport"
   },
   {
     "id": "f1184a0f-78ae-47fc-a3ad-795d158d9b84",
@@ -4351,7 +4323,7 @@
     "brand_id": "36f1b599-caad-4110-815c-0bc9539572ec",
     "brand_name": "Chrysler",
     "brand_slug": "chrysler",
-    "model_name": "SALON"
+    "model_name": "Salon"
   },
   {
     "id": "4b59c53b-29d8-4a7e-b819-04e852cb5843",
@@ -4564,13 +4536,6 @@
     "model_name": "C4 Cactus"
   },
   {
-    "id": "894a22c3-df2b-5a24-a6c5-29ed0774e552",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "C4 Grand Picasso"
-  },
-  {
     "id": "5cb29ce0-5536-581a-944d-5327f37beb09",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
@@ -4632,13 +4597,6 @@
     "brand_name": "Citroën",
     "brand_slug": "citroen",
     "model_name": "C8"
-  },
-  {
-    "id": "41578169-32eb-4580-8ce7-4886212d68f4",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "Citren Traction 11L Faux"
   },
   {
     "id": "11614516-7d1a-4935-8d07-2aef3d04ff71",
@@ -4842,6 +4800,13 @@
     "brand_name": "Citroën",
     "brand_slug": "citroen",
     "model_name": "Traction 11B Family"
+  },
+  {
+    "id": "41578169-32eb-4580-8ce7-4886212d68f4",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Traction 11L Faux"
   },
   {
     "id": "9810fac8-863e-40dc-9a7c-e4cee4265bc7",
@@ -5233,14 +5198,14 @@
     "brand_id": "3bd7bd4d-e405-450b-8002-3b37cb145b36",
     "brand_name": "Daewoo",
     "brand_slug": "daewoo",
-    "model_name": "LANOS"
+    "model_name": "Lanos"
   },
   {
     "id": "e9aa03e6-68a4-41b7-b570-8b38ee04ce2b",
     "brand_id": "3bd7bd4d-e405-450b-8002-3b37cb145b36",
     "brand_name": "Daewoo",
     "brand_slug": "daewoo",
-    "model_name": "LEGANZA"
+    "model_name": "Leganza"
   },
   {
     "id": "62b92328-a043-4034-ac8e-ed3e030a0541",
@@ -5268,7 +5233,7 @@
     "brand_id": "3bd7bd4d-e405-450b-8002-3b37cb145b36",
     "brand_name": "Daewoo",
     "brand_slug": "daewoo",
-    "model_name": "NUBIRA"
+    "model_name": "Nubira"
   },
   {
     "id": "8d7ca8cd-3782-5367-84a9-4f3c808f74a4",
@@ -5380,7 +5345,7 @@
     "brand_id": "0449d218-48d4-429c-b599-11099ddb3b3b",
     "brand_name": "Dodge",
     "brand_slug": "dodge",
-    "model_name": "ARIES"
+    "model_name": "Aries"
   },
   {
     "id": "219cc75c-0808-448b-bb46-6c593fbee58d",
@@ -5485,7 +5450,7 @@
     "brand_id": "0449d218-48d4-429c-b599-11099ddb3b3b",
     "brand_name": "Dodge",
     "brand_slug": "dodge",
-    "model_name": "DIPLOMAT"
+    "model_name": "Diplomat"
   },
   {
     "id": "dfed7ae1-8ce0-4032-88bb-79f9d047c9bf",
@@ -5534,7 +5499,7 @@
     "brand_id": "0449d218-48d4-429c-b599-11099ddb3b3b",
     "brand_name": "Dodge",
     "brand_slug": "dodge",
-    "model_name": "LANCER"
+    "model_name": "Lancer"
   },
   {
     "id": "30440e9b-f64f-42da-b343-5980ed5eae8a",
@@ -5688,7 +5653,7 @@
     "brand_id": "0449d218-48d4-429c-b599-11099ddb3b3b",
     "brand_name": "Dodge",
     "brand_slug": "dodge",
-    "model_name": "ST.REGIS"
+    "model_name": "St. Regis"
   },
   {
     "id": "2089bc0e-88bc-40a3-91cd-e3c604c6eddb",
@@ -5786,14 +5751,14 @@
     "brand_id": "5081f41e-1651-4c87-9dd4-86727b339520",
     "brand_name": "Eagle",
     "brand_slug": "eagle",
-    "model_name": "MEDALLION"
+    "model_name": "Medallion"
   },
   {
     "id": "a938bb86-05ae-4ca8-9230-3b7669d0d220",
     "brand_id": "5081f41e-1651-4c87-9dd4-86727b339520",
     "brand_name": "Eagle",
     "brand_slug": "eagle",
-    "model_name": "PREMIER"
+    "model_name": "Premier"
   },
   {
     "id": "75c3f1f6-b737-41bb-95ee-0fa80c6b9fad",
@@ -5821,7 +5786,7 @@
     "brand_id": "5081f41e-1651-4c87-9dd4-86727b339520",
     "brand_name": "Eagle",
     "brand_slug": "eagle",
-    "model_name": "VISTA"
+    "model_name": "Vista"
   },
   {
     "id": "6f1adde9-391f-430c-85de-b70f94ae3a50",
@@ -6972,13 +6937,6 @@
     "model_name": "500 Topolino"
   },
   {
-    "id": "01656687-26dd-4ac0-bd0f-77230f96e974",
-    "brand_id": "2168ac2b-0206-4f83-8150-1c4aca8b4ce3",
-    "brand_name": "Fiat",
-    "brand_slug": "fiat",
-    "model_name": "500 X"
-  },
-  {
     "id": "b669e0b4-539a-4e7c-88e5-a6026f6c1d1b",
     "brand_id": "2168ac2b-0206-4f83-8150-1c4aca8b4ce3",
     "brand_name": "Fiat",
@@ -7432,6 +7390,13 @@
     "brand_name": "Fiat",
     "brand_slug": "fiat",
     "model_name": "Fullback Extended Cab"
+  },
+  {
+    "id": "677f6e12-0275-58f3-9e0d-aad0db0db958",
+    "brand_id": "2168ac2b-0206-4f83-8150-1c4aca8b4ce3",
+    "brand_name": "Fiat",
+    "brand_slug": "fiat",
+    "model_name": "Grande Panda"
   },
   {
     "id": "b9564fa6-8d82-4f74-b2d0-b3cf7910c030",
@@ -8013,13 +7978,6 @@
     "brand_name": "Ford",
     "brand_slug": "ford",
     "model_name": "F-150 Regular Cab"
-  },
-  {
-    "id": "f6ccef1d-fb40-4f78-ab90-7645ca1d4d00",
-    "brand_id": "c2afc0ae-ce8a-45b3-ac45-e4c8236ccab8",
-    "brand_name": "Ford",
-    "brand_slug": "ford",
-    "model_name": "F-150 Super Cab"
   },
   {
     "id": "f2cf92e6-f3c1-40e8-8838-be46286f6ce0",
@@ -8680,6 +8638,13 @@
     "model_name": "Transit"
   },
   {
+    "id": "fe875540-e382-4c61-b1df-9a0b0dcf254d",
+    "brand_id": "c2afc0ae-ce8a-45b3-ac45-e4c8236ccab8",
+    "brand_name": "Ford",
+    "brand_slug": "ford",
+    "model_name": "Transit / Tourneo Connect"
+  },
+  {
     "id": "e0e1f996-3836-4586-ab0d-3b4619d66604",
     "brand_id": "c2afc0ae-ce8a-45b3-ac45-e4c8236ccab8",
     "brand_name": "Ford",
@@ -8699,13 +8664,6 @@
     "brand_name": "Ford",
     "brand_slug": "ford",
     "model_name": "Transit Custom"
-  },
-  {
-    "id": "fe875540-e382-4c61-b1df-9a0b0dcf254d",
-    "brand_id": "c2afc0ae-ce8a-45b3-ac45-e4c8236ccab8",
-    "brand_name": "Ford",
-    "brand_slug": "ford",
-    "model_name": "TRANSIT/TOURNEO CONNECT"
   },
   {
     "id": "a6149aff-3afe-46e5-8e34-41cfe19b70ec",
@@ -9604,13 +9562,6 @@
     "model_name": "Civic Type S"
   },
   {
-    "id": "fcc313f2-70ad-465b-8ab9-fa62641b26d4",
-    "brand_id": "aa48d030-4df7-4c31-8a78-87b6e9c00b0f",
-    "brand_name": "Honda",
-    "brand_slug": "honda",
-    "model_name": "Civic Type-R"
-  },
-  {
     "id": "d166c6f2-6817-469f-a6d3-0a6e9613f0d9",
     "brand_id": "aa48d030-4df7-4c31-8a78-87b6e9c00b0f",
     "brand_name": "Honda",
@@ -9749,13 +9700,6 @@
     "brand_name": "Honda",
     "brand_slug": "honda",
     "model_name": "Jazz/City"
-  },
-  {
-    "id": "74b339bd-453c-48e2-aff9-0c17924294ac",
-    "brand_id": "aa48d030-4df7-4c31-8a78-87b6e9c00b0f",
-    "brand_name": "Honda",
-    "brand_slug": "honda",
-    "model_name": "Jazz/Fit"
   },
   {
     "id": "78c6e5b8-80d0-4573-adde-2f77e5f16f02",
@@ -9940,13 +9884,6 @@
     "model_name": "H9"
   },
   {
-    "id": "a84eb627-3225-4244-83da-8b14902174a2",
-    "brand_id": "c605d04f-002a-4a35-ae3b-3c5d69f6bb81",
-    "brand_name": "Hyundai",
-    "brand_slug": "hyundai",
-    "model_name": "/ Tiburon"
-  },
-  {
     "id": "9f214f53-94a0-4b77-9c89-fa3834306679",
     "brand_id": "c605d04f-002a-4a35-ae3b-3c5d69f6bb81",
     "brand_name": "Hyundai",
@@ -10094,6 +10031,13 @@
     "model_name": "Grandeur"
   },
   {
+    "id": "e1323e11-ec86-47e9-87a6-6d071193bf44",
+    "brand_id": "c605d04f-002a-4a35-ae3b-3c5d69f6bb81",
+    "brand_name": "Hyundai",
+    "brand_slug": "hyundai",
+    "model_name": "Grandeur / Azera"
+  },
+  {
     "id": "d863fe41-25ae-53cd-90b4-94afe267b9b9",
     "brand_id": "c605d04f-002a-4a35-ae3b-3c5d69f6bb81",
     "brand_name": "Hyundai",
@@ -10106,13 +10050,6 @@
     "brand_name": "Hyundai",
     "brand_slug": "hyundai",
     "model_name": "H350"
-  },
-  {
-    "id": "e1323e11-ec86-47e9-87a6-6d071193bf44",
-    "brand_id": "c605d04f-002a-4a35-ae3b-3c5d69f6bb81",
-    "brand_name": "Hyundai",
-    "brand_slug": "hyundai",
-    "model_name": "Hyindai Grandeur / Azera"
   },
   {
     "id": "48637cbe-e97e-402e-ab89-7fbe463eca0d",
@@ -10260,6 +10197,13 @@
     "brand_name": "Hyundai",
     "brand_slug": "hyundai",
     "model_name": "Ioniq 6"
+  },
+  {
+    "id": "6d745e4f-7e9d-5b74-9745-85d903153a07",
+    "brand_id": "c605d04f-002a-4a35-ae3b-3c5d69f6bb81",
+    "brand_name": "Hyundai",
+    "brand_slug": "hyundai",
+    "model_name": "Ioniq 9"
   },
   {
     "id": "99950ac7-ef65-4565-b03c-c552a1846d42",
@@ -10442,6 +10386,13 @@
     "brand_name": "Hyundai",
     "brand_slug": "hyundai",
     "model_name": "Terracan"
+  },
+  {
+    "id": "a84eb627-3225-4244-83da-8b14902174a2",
+    "brand_id": "c605d04f-002a-4a35-ae3b-3c5d69f6bb81",
+    "brand_name": "Hyundai",
+    "brand_slug": "hyundai",
+    "model_name": "Tiburon"
   },
   {
     "id": "89f100d8-aadb-49c9-8a11-6c4de61dc9ae",
@@ -10959,7 +10910,7 @@
     "brand_id": "2ec88c38-19ad-40c9-b755-1064fc15dccb",
     "brand_name": "Isuzu",
     "brand_slug": "isuzu",
-    "model_name": "IMPULSE"
+    "model_name": "Impulse"
   },
   {
     "id": "8b91f6de-e035-45a4-9e04-d2a532fb9207",
@@ -11043,7 +10994,7 @@
     "brand_id": "2ec88c38-19ad-40c9-b755-1064fc15dccb",
     "brand_name": "Isuzu",
     "brand_slug": "isuzu",
-    "model_name": "REACH"
+    "model_name": "Reach"
   },
   {
     "id": "24560426-49e5-4fe6-81ad-9db741f16b2f",
@@ -11135,13 +11086,6 @@
     "brand_name": "Jaecoo",
     "brand_slug": "jaecoo",
     "model_name": "J7"
-  },
-  {
-    "id": "e76ec654-9ab0-5d74-911b-36acdc763637",
-    "brand_id": "d360c807-c006-4ec3-b67c-01f84d8ee80f",
-    "brand_name": "Jaecoo",
-    "brand_slug": "jaecoo",
-    "model_name": "Jaecoo 7"
   },
   {
     "id": "a4a42a01-1a03-422d-a03d-e52f5c709821",
@@ -11389,13 +11333,6 @@
     "model_name": "Grand Cherokee L"
   },
   {
-    "id": "99ccdc04-87a3-4595-a61a-380cbb8e4062",
-    "brand_id": "27372e3c-a927-4c14-88ea-a49f902af8fe",
-    "brand_name": "Jeep",
-    "brand_slug": "jeep",
-    "model_name": "Grand Cherokee SRT-8"
-  },
-  {
     "id": "d860977c-ce44-469c-bc16-ecca35cd32de",
     "brand_id": "27372e3c-a927-4c14-88ea-a49f902af8fe",
     "brand_name": "Jeep",
@@ -11407,7 +11344,7 @@
     "brand_id": "27372e3c-a927-4c14-88ea-a49f902af8fe",
     "brand_name": "Jeep",
     "brand_slug": "jeep",
-    "model_name": "GRAND CHEROKEE TRACKHAWK"
+    "model_name": "Grand Cherokee Trackhawk"
   },
   {
     "id": "7efe1aab-7d36-4f07-a60a-ddfdfa179b69",
@@ -11718,13 +11655,6 @@
     "model_name": "cee'd"
   },
   {
-    "id": "23e49746-0cee-444e-bdee-03722837bcac",
-    "brand_id": "dce6a5fa-ecd1-4ce7-b7d0-779d22e1fe23",
-    "brand_name": "Kia",
-    "brand_slug": "kia",
-    "model_name": "cee'd Sport Wagon"
-  },
-  {
     "id": "d1f64a80-d41f-410a-b205-4b27a388fd46",
     "brand_id": "dce6a5fa-ecd1-4ce7-b7d0-779d22e1fe23",
     "brand_name": "Kia",
@@ -11772,6 +11702,13 @@
     "brand_name": "Kia",
     "brand_slug": "kia",
     "model_name": "EV3"
+  },
+  {
+    "id": "e51e657d-925a-503d-acfd-570c24d2c56f",
+    "brand_id": "dce6a5fa-ecd1-4ce7-b7d0-779d22e1fe23",
+    "brand_name": "Kia",
+    "brand_slug": "kia",
+    "model_name": "EV4"
   },
   {
     "id": "74413c3c-bd7e-4700-8079-33dfdb587317",
@@ -11849,13 +11786,6 @@
     "brand_name": "Kia",
     "brand_slug": "kia",
     "model_name": "K9 / K900"
-  },
-  {
-    "id": "7370ef98-79a1-4461-8d18-4f61adba4222",
-    "brand_id": "dce6a5fa-ecd1-4ce7-b7d0-779d22e1fe23",
-    "brand_name": "Kia",
-    "brand_slug": "kia",
-    "model_name": "K900/K9"
   },
   {
     "id": "d298f24d-6845-50dc-8a9f-4909736aa336",
@@ -11949,25 +11879,11 @@
     "model_name": "Pride"
   },
   {
-    "id": "955ec672-454e-4b71-8f4e-72c7fb362080",
-    "brand_id": "dce6a5fa-ecd1-4ce7-b7d0-779d22e1fe23",
-    "brand_name": "Kia",
-    "brand_slug": "kia",
-    "model_name": "Pro cee'd"
-  },
-  {
     "id": "80f41385-3960-4ea2-ae4c-cac57fcdcef9",
     "brand_id": "dce6a5fa-ecd1-4ce7-b7d0-779d22e1fe23",
     "brand_name": "Kia",
     "brand_slug": "kia",
     "model_name": "pro_cee'd"
-  },
-  {
-    "id": "eb286bb2-4b4c-4390-80dc-9656566a3445",
-    "brand_id": "dce6a5fa-ecd1-4ce7-b7d0-779d22e1fe23",
-    "brand_name": "Kia",
-    "brand_slug": "kia",
-    "model_name": "pro_cee’d"
   },
   {
     "id": "659aa4b4-a5bc-4d8a-8f95-909effa37560",
@@ -12474,18 +12390,18 @@
     "model_name": "Huracan Evo"
   },
   {
-    "id": "138b04e2-f579-4ec9-9c16-495540eab562",
-    "brand_id": "1f53f409-168e-48e2-acd5-1939b19fd368",
-    "brand_name": "Lamborghini",
-    "brand_slug": "lamborghini",
-    "model_name": "Huracan Evo Epyder"
-  },
-  {
     "id": "946064dc-4612-40df-9c09-d8bcd3c2ae55",
     "brand_id": "1f53f409-168e-48e2-acd5-1939b19fd368",
     "brand_name": "Lamborghini",
     "brand_slug": "lamborghini",
     "model_name": "Huracan EVO RWD"
+  },
+  {
+    "id": "138b04e2-f579-4ec9-9c16-495540eab562",
+    "brand_id": "1f53f409-168e-48e2-acd5-1939b19fd368",
+    "brand_name": "Lamborghini",
+    "brand_slug": "lamborghini",
+    "model_name": "Huracan Evo Spyder"
   },
   {
     "id": "1cad7488-89a0-4e5f-8622-7a2c59e39458",
@@ -12521,6 +12437,13 @@
     "brand_name": "Lamborghini",
     "brand_slug": "lamborghini",
     "model_name": "Huracan Performante Spyder"
+  },
+  {
+    "id": "d04e6230-4f99-4d24-85e2-f568d775c957",
+    "brand_id": "1f53f409-168e-48e2-acd5-1939b19fd368",
+    "brand_name": "Lamborghini",
+    "brand_slug": "lamborghini",
+    "model_name": "Huracan Sterrato"
   },
   {
     "id": "425922a9-39eb-4048-9d5a-310ebd46af85",
@@ -12570,13 +12493,6 @@
     "brand_name": "Lamborghini",
     "brand_slug": "lamborghini",
     "model_name": "Jarama Rallye 1972"
-  },
-  {
-    "id": "d04e6230-4f99-4d24-85e2-f568d775c957",
-    "brand_id": "1f53f409-168e-48e2-acd5-1939b19fd368",
-    "brand_name": "Lamborghini",
-    "brand_slug": "lamborghini",
-    "model_name": "Lamborgini Huracan Sterrato"
   },
   {
     "id": "bdc6a327-95c6-45c9-b80b-21f754de36fb",
@@ -12787,13 +12703,6 @@
     "brand_name": "Lancia",
     "brand_slug": "lancia",
     "model_name": "Ypsilon"
-  },
-  {
-    "id": "e9604707-db1a-4a69-b22f-42e2e8daf60a",
-    "brand_id": "a4705cc9-3a13-40e8-9248-6659c49face4",
-    "brand_name": "Land Rover",
-    "brand_slug": "land-rover",
-    "model_name": "2023LAND ROVER Range Rover Sport"
   },
   {
     "id": "3be62113-7a22-5f72-b92d-4f7389b6f5e5",
@@ -13402,7 +13311,7 @@
     "brand_id": "761adb05-8d7f-4b7b-9d93-6598039b7ac5",
     "brand_name": "Lotus",
     "brand_slug": "lotus",
-    "model_name": "ELETRE"
+    "model_name": "Eletre"
   },
   {
     "id": "6adb1b3c-81a6-4e4a-8920-ae5037f49776",
@@ -13944,13 +13853,6 @@
     "model_name": "3 MPS / MAZDASPEED3"
   },
   {
-    "id": "b7c75b01-8fe1-4ffc-827a-6dc7948b10bb",
-    "brand_id": "254cd861-fa2d-4bd0-a41b-c20f49e2d825",
-    "brand_name": "Mazda",
-    "brand_slug": "mazda",
-    "model_name": "3/Axela"
-  },
-  {
     "id": "bf515a82-195a-47c3-a17c-b26c278183cc",
     "brand_id": "254cd861-fa2d-4bd0-a41b-c20f49e2d825",
     "brand_name": "Mazda",
@@ -13998,20 +13900,6 @@
     "brand_name": "Mazda",
     "brand_slug": "mazda",
     "model_name": "6 MPS"
-  },
-  {
-    "id": "d654dc0f-9dd8-4a3e-891e-41c649384a42",
-    "brand_id": "254cd861-fa2d-4bd0-a41b-c20f49e2d825",
-    "brand_name": "Mazda",
-    "brand_slug": "mazda",
-    "model_name": "6/Atenza"
-  },
-  {
-    "id": "30060779-73a9-4095-a6ca-2a76c46b6081",
-    "brand_id": "254cd861-fa2d-4bd0-a41b-c20f49e2d825",
-    "brand_name": "Mazda",
-    "brand_slug": "mazda",
-    "model_name": "6/Atenza Wagon"
   },
   {
     "id": "c4e8f0f0-ad03-4bf8-adb9-905e8dfe4c9f",
@@ -14154,20 +14042,6 @@
     "model_name": "Lantis"
   },
   {
-    "id": "7f47bc8f-5cbf-54d2-9830-9c029850ea34",
-    "brand_id": "254cd861-fa2d-4bd0-a41b-c20f49e2d825",
-    "brand_name": "Mazda",
-    "brand_slug": "mazda",
-    "model_name": "Mazda 3"
-  },
-  {
-    "id": "39f6ed21-4f2b-55c8-9de5-7d9ddf28f448",
-    "brand_id": "254cd861-fa2d-4bd0-a41b-c20f49e2d825",
-    "brand_name": "Mazda",
-    "brand_slug": "mazda",
-    "model_name": "Mazda 6"
-  },
-  {
     "id": "9793f61f-e947-5a10-a548-214a26f2838d",
     "brand_id": "254cd861-fa2d-4bd0-a41b-c20f49e2d825",
     "brand_name": "Mazda",
@@ -14210,18 +14084,18 @@
     "model_name": "MX-5 / Miata"
   },
   {
+    "id": "b5865f4d-50e6-4055-8b7c-691c95576975",
+    "brand_id": "254cd861-fa2d-4bd0-a41b-c20f49e2d825",
+    "brand_name": "Mazda",
+    "brand_slug": "mazda",
+    "model_name": "MX-5 / Miata Mazdaspeed"
+  },
+  {
     "id": "9e519ccd-d47c-4acc-936a-b0bae29e0852",
     "brand_id": "254cd861-fa2d-4bd0-a41b-c20f49e2d825",
     "brand_name": "Mazda",
     "brand_slug": "mazda",
     "model_name": "MX-5 / Miata RF"
-  },
-  {
-    "id": "08c0db3e-7321-4c42-8b44-a4b77a6686c7",
-    "brand_id": "254cd861-fa2d-4bd0-a41b-c20f49e2d825",
-    "brand_name": "Mazda",
-    "brand_slug": "mazda",
-    "model_name": "MX-5/Miata"
   },
   {
     "id": "a0e804a7-fb89-4499-b34b-4a2584ed90c7",
@@ -14250,13 +14124,6 @@
     "brand_name": "Mazda",
     "brand_slug": "mazda",
     "model_name": "RX-8"
-  },
-  {
-    "id": "b5865f4d-50e6-4055-8b7c-691c95576975",
-    "brand_id": "254cd861-fa2d-4bd0-a41b-c20f49e2d825",
-    "brand_name": "Mazda",
-    "brand_slug": "mazda",
-    "model_name": "speed MX-5 / Miata"
   },
   {
     "id": "487c8454-bdf4-4673-8314-3ad4f6da73be",
@@ -14417,14 +14284,14 @@
     "brand_id": "299c96ac-7e18-49d0-a4e8-88b4d2bb040e",
     "brand_name": "McLaren",
     "brand_slug": "mclaren",
-    "model_name": "SENNA"
+    "model_name": "Senna"
   },
   {
     "id": "4e2f62f2-fb97-4856-b9c0-0d34a7df369b",
     "brand_id": "299c96ac-7e18-49d0-a4e8-88b4d2bb040e",
     "brand_name": "McLaren",
     "brand_slug": "mclaren",
-    "model_name": "SENNA GTR"
+    "model_name": "Senna GTR"
   },
   {
     "id": "8f82a1e3-e838-4421-9618-d5e6bc360f3b",
@@ -15057,13 +14924,6 @@
     "model_name": "CLS-Klasse"
   },
   {
-    "id": "ae99e004-c23e-4ca3-83e5-3954a6302fdd",
-    "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
-    "brand_name": "Mercedes-Benz",
-    "brand_slug": "mercedes-benz",
-    "model_name": "CLS63 AMG"
-  },
-  {
     "id": "ae5eaf95-40f7-4a79-ac6d-e0728b4995c9",
     "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
     "brand_name": "Mercedes-Benz",
@@ -15190,25 +15050,11 @@
     "model_name": "E-Serisi T-Modell All Terrain"
   },
   {
-    "id": "f17f445f-3d92-4e13-8137-dfe2ac37ae9c",
-    "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
-    "brand_name": "Mercedes-Benz",
-    "brand_slug": "mercedes-benz",
-    "model_name": "E-Serisi T-Modell All-Terrain"
-  },
-  {
     "id": "7e825dab-bff5-4988-81bb-970edf0cb81f",
     "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
     "brand_name": "Mercedes-Benz",
     "brand_slug": "mercedes-benz",
     "model_name": "E-Serisi Wagon"
-  },
-  {
-    "id": "05e64dc5-1f85-4267-a9fa-e8ad65ae00fd",
-    "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
-    "brand_name": "Mercedes-Benz",
-    "brand_slug": "mercedes-benz",
-    "model_name": "E63 AMG"
   },
   {
     "id": "d545e218-e663-4b68-a6a2-770c29f2ab71",
@@ -15351,13 +15197,6 @@
     "model_name": "G5"
   },
   {
-    "id": "0682a586-5c3d-42ff-9b49-5478e2a58267",
-    "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
-    "brand_name": "Mercedes-Benz",
-    "brand_slug": "mercedes-benz",
-    "model_name": "G55 AMG"
-  },
-  {
     "id": "42984f83-abf3-49a4-a03c-4dbb7866f2b6",
     "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
     "brand_name": "Mercedes-Benz",
@@ -15463,11 +15302,11 @@
     "model_name": "Maybach EQS"
   },
   {
-    "id": "fc807b9a-0ab1-5a83-b327-d18b0f73e4e9",
+    "id": "40445783-6ffe-414a-88f6-fc22505fc506",
     "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
     "brand_name": "Mercedes-Benz",
     "brand_slug": "mercedes-benz",
-    "model_name": "Maybach S"
+    "model_name": "Maybach EQS 680 SUV"
   },
   {
     "id": "34bfa07f-3215-4fa4-a85a-19b19cea07bd",
@@ -15475,41 +15314,6 @@
     "brand_name": "Mercedes-Benz",
     "brand_slug": "mercedes-benz",
     "model_name": "Maybach S 580 e"
-  },
-  {
-    "id": "39a7cc2c-7eba-4f4e-9e4d-66dade5d5d69",
-    "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
-    "brand_name": "Mercedes-Benz",
-    "brand_slug": "mercedes-benz",
-    "model_name": "Mercedes E-Serisi"
-  },
-  {
-    "id": "244e41dd-670c-4af4-9b5a-9636c7ae5544",
-    "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
-    "brand_name": "Mercedes-Benz",
-    "brand_slug": "mercedes-benz",
-    "model_name": "Mercedes S123"
-  },
-  {
-    "id": "62b395a9-2cdb-48ff-8213-30d51f6a394a",
-    "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
-    "brand_name": "Mercedes-Benz",
-    "brand_slug": "mercedes-benz",
-    "model_name": "Mercedes-AMG S 63"
-  },
-  {
-    "id": "40445783-6ffe-414a-88f6-fc22505fc506",
-    "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
-    "brand_name": "Mercedes-Benz",
-    "brand_slug": "mercedes-benz",
-    "model_name": "Mercedes-Maybach EQS 680 SUV"
-  },
-  {
-    "id": "4e73c277-6d3e-4004-8c24-eb7f4d589ebc",
-    "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
-    "brand_name": "Mercedes-Benz",
-    "brand_slug": "mercedes-benz",
-    "model_name": "Meredes-Benz SLS AMG"
   },
   {
     "id": "2e3ddb27-7bb5-57c6-8705-ba0badc38bf2",
@@ -15538,13 +15342,6 @@
     "brand_name": "Mercedes-Benz",
     "brand_slug": "mercedes-benz",
     "model_name": "ML-Klasse"
-  },
-  {
-    "id": "2e122ae5-3c1a-4463-845f-ca12cde255e0",
-    "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
-    "brand_name": "Mercedes-Benz",
-    "brand_slug": "mercedes-benz",
-    "model_name": "ML63 AMG"
   },
   {
     "id": "ae65ec39-65c6-4599-b155-283fc29f68a9",
@@ -15673,6 +15470,13 @@
     "model_name": "S-Serisi Maybach"
   },
   {
+    "id": "244e41dd-670c-4af4-9b5a-9636c7ae5544",
+    "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
+    "brand_name": "Mercedes-Benz",
+    "brand_slug": "mercedes-benz",
+    "model_name": "S123"
+  },
+  {
     "id": "d1ef0e4b-f64b-4cc2-920f-37a8bd0002ae",
     "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
     "brand_name": "Mercedes-Benz",
@@ -15680,25 +15484,11 @@
     "model_name": "S600 Pullman Maybach"
   },
   {
-    "id": "1bfd7079-016f-4341-a7ea-7b3dd7ab8ebe",
-    "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
-    "brand_name": "Mercedes-Benz",
-    "brand_slug": "mercedes-benz",
-    "model_name": "S63 AMG"
-  },
-  {
-    "id": "836dae22-3a3e-4dc7-901c-3b33de956545",
-    "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
-    "brand_name": "Mercedes-Benz",
-    "brand_slug": "mercedes-benz",
-    "model_name": "S65 AMG"
-  },
-  {
     "id": "bc561ce8-a1e5-4746-8d91-d08f3488253b",
     "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
     "brand_name": "Mercedes-Benz",
     "brand_slug": "mercedes-benz",
-    "model_name": "S650 PULLMAN MAYBACH"
+    "model_name": "S650 Pullman Maybach"
   },
   {
     "id": "d5652594-bc21-45c0-8152-71288966bc4e",
@@ -16342,14 +16132,14 @@
     "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
     "brand_name": "Mercedes-Benz",
     "brand_slug": "mercedes-benz",
-    "model_name": "VANEO"
+    "model_name": "Vaneo"
   },
   {
     "id": "89c2df33-dd1a-4288-9f5c-333b35df2f42",
     "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
     "brand_name": "Mercedes-Benz",
     "brand_slug": "mercedes-benz",
-    "model_name": "VIANO"
+    "model_name": "Viano"
   },
   {
     "id": "0c5b22dd-6c79-58b3-8925-dc7d2b3e3fc4",
@@ -16433,7 +16223,7 @@
     "brand_id": "763c201a-d17a-4cce-8070-55b39bfe8f22",
     "brand_name": "Mercury",
     "brand_slug": "mercury",
-    "model_name": "MARQUIS"
+    "model_name": "Marquis"
   },
   {
     "id": "74e1a748-0baa-4425-8868-f8830b0370d2",
@@ -17010,13 +16800,6 @@
     "model_name": "Outlander PHEV"
   },
   {
-    "id": "c49a683e-079d-499c-bd99-6dfbe78cd707",
-    "brand_id": "11f05e14-805f-4fb6-bdc2-0abb850d6c64",
-    "brand_name": "Mitsubishi",
-    "brand_slug": "mitsubishi",
-    "model_name": "Outlander/Airtrek"
-  },
-  {
     "id": "5ccf72fc-f179-4a3f-9e7a-b44b2357cc2c",
     "brand_id": "11f05e14-805f-4fb6-bdc2-0abb850d6c64",
     "brand_name": "Mitsubishi",
@@ -17290,25 +17073,11 @@
     "model_name": "200 SX"
   },
   {
-    "id": "09e62151-8f15-4601-8127-0662dc4699d4",
-    "brand_id": "aaad8d25-e77a-4fea-8daa-672ebedb664a",
-    "brand_name": "Nissan",
-    "brand_slug": "nissan",
-    "model_name": "200SX"
-  },
-  {
     "id": "c946cdc0-c06e-4b15-91df-2a900649127f",
     "brand_id": "aaad8d25-e77a-4fea-8daa-672ebedb664a",
     "brand_name": "Nissan",
     "brand_slug": "nissan",
     "model_name": "300 ZX"
-  },
-  {
-    "id": "72e952c8-149b-4644-968a-12a79159e888",
-    "brand_id": "aaad8d25-e77a-4fea-8daa-672ebedb664a",
-    "brand_name": "Nissan",
-    "brand_slug": "nissan",
-    "model_name": "350 Z"
   },
   {
     "id": "44221d4c-168e-4b2f-94bf-23c28789fce5",
@@ -17358,13 +17127,6 @@
     "brand_name": "Nissan",
     "brand_slug": "nissan",
     "model_name": "Almera Tino"
-  },
-  {
-    "id": "1583f359-72f5-479a-824e-f9908278335f",
-    "brand_id": "aaad8d25-e77a-4fea-8daa-672ebedb664a",
-    "brand_name": "Nissan",
-    "brand_slug": "nissan",
-    "model_name": "Almera/Pulsar 4 Doors"
   },
   {
     "id": "6e476019-1911-4ac2-8606-1c8c2ece4b34",
@@ -18060,11 +17822,11 @@
     "model_name": "5"
   },
   {
-    "id": "1dae91ba-1c6e-442b-bbf8-a65454369af2",
+    "id": "7d77cb2f-2640-5926-a7f5-6edf5b49ee32",
     "brand_id": "5eb653b9-9b96-4f82-867f-a627e0ee18ce",
     "brand_name": "Omoda",
     "brand_slug": "omoda",
-    "model_name": "5 EV"
+    "model_name": "5 Pro"
   },
   {
     "id": "f20f89e0-9263-4c42-9e75-185ebe01dfbd",
@@ -18081,25 +17843,11 @@
     "model_name": "9"
   },
   {
-    "id": "1fde7a40-a5e0-5686-aa25-2e30c4fc6748",
-    "brand_id": "5eb653b9-9b96-4f82-867f-a627e0ee18ce",
-    "brand_name": "Omoda",
-    "brand_slug": "omoda",
-    "model_name": "Omoda 5"
-  },
-  {
-    "id": "7d77cb2f-2640-5926-a7f5-6edf5b49ee32",
-    "brand_id": "5eb653b9-9b96-4f82-867f-a627e0ee18ce",
-    "brand_name": "Omoda",
-    "brand_slug": "omoda",
-    "model_name": "Omoda 5 Pro"
-  },
-  {
     "id": "0466047c-5d3a-551c-8025-d01d50c9511e",
     "brand_id": "5eb653b9-9b96-4f82-867f-a627e0ee18ce",
     "brand_name": "Omoda",
     "brand_slug": "omoda",
-    "model_name": "Omoda E5"
+    "model_name": "E5"
   },
   {
     "id": "2410c1e7-e309-4540-b4c5-4d26911d32c3",
@@ -19191,7 +18939,7 @@
     "brand_id": "13ff8898-4063-4aad-9375-d88187d61119",
     "brand_name": "Peugeot",
     "brand_slug": "peugeot",
-    "model_name": "RIFTER"
+    "model_name": "Rifter"
   },
   {
     "id": "ec37b939-5d85-4124-97e5-67912fce7265",
@@ -19254,7 +19002,7 @@
     "brand_id": "681c58f3-6004-435d-8eb6-b8fe9e804afb",
     "brand_name": "Plymouth",
     "brand_slug": "plymouth",
-    "model_name": "CARAVELLE"
+    "model_name": "Caravelle"
   },
   {
     "id": "c6ddcfa6-f06f-4eb5-92f1-41d0862d6c22",
@@ -19282,7 +19030,7 @@
     "brand_id": "681c58f3-6004-435d-8eb6-b8fe9e804afb",
     "brand_name": "Plymouth",
     "brand_slug": "plymouth",
-    "model_name": "GRAN FURY"
+    "model_name": "Gran Fury"
   },
   {
     "id": "0ba08a78-cac9-4e66-bf0d-9a128eea7a2c",
@@ -19296,7 +19044,7 @@
     "brand_id": "681c58f3-6004-435d-8eb6-b8fe9e804afb",
     "brand_name": "Plymouth",
     "brand_slug": "plymouth",
-    "model_name": "HORIZON"
+    "model_name": "Horizon"
   },
   {
     "id": "7e809aa3-0c39-45ae-9711-013365a8f674",
@@ -19359,7 +19107,7 @@
     "brand_id": "681c58f3-6004-435d-8eb6-b8fe9e804afb",
     "brand_name": "Plymouth",
     "brand_slug": "plymouth",
-    "model_name": "TURISMO"
+    "model_name": "Turismo"
   },
   {
     "id": "7fc3ce02-c9d1-4f47-8519-e345b784d706",
@@ -19908,13 +19656,6 @@
     "model_name": "911 Turbo \"Flachbau\""
   },
   {
-    "id": "33295ebf-a041-45ba-a4af-42dbe890312e",
-    "brand_id": "cab994d8-42be-47ea-87bc-121fadc5d4f1",
-    "brand_name": "Porsche",
-    "brand_slug": "porsche",
-    "model_name": "911 Turbo \"Flachtbau\""
-  },
-  {
     "id": "f96d4ac2-2864-4b07-8d72-dd585cca360a",
     "brand_id": "cab994d8-42be-47ea-87bc-121fadc5d4f1",
     "brand_name": "Porsche",
@@ -20094,7 +19835,7 @@
     "brand_id": "cab994d8-42be-47ea-87bc-121fadc5d4f1",
     "brand_name": "Porsche",
     "brand_slug": "porsche",
-    "model_name": "CAYENNE GTS"
+    "model_name": "Cayenne GTS"
   },
   {
     "id": "556b0073-7f3c-4c7b-978a-48efd166cfee",
@@ -20200,13 +19941,6 @@
     "brand_name": "Porsche",
     "brand_slug": "porsche",
     "model_name": "Cayman S"
-  },
-  {
-    "id": "7700d71e-6c78-4bc1-8870-fd57a919bc30",
-    "brand_id": "cab994d8-42be-47ea-87bc-121fadc5d4f1",
-    "brand_name": "Porsche",
-    "brand_slug": "porsche",
-    "model_name": "CCayenne Turbo"
   },
   {
     "id": "e7f381d4-9404-40e1-bd6d-35f9c03f0fb7",
@@ -20804,13 +20538,6 @@
     "model_name": "Clio"
   },
   {
-    "id": "6480d281-e2cb-4a3a-9a95-8a2bf5de6977",
-    "brand_id": "2e8974f8-fdae-43c6-987d-c9a12d26a428",
-    "brand_name": "Renault",
-    "brand_slug": "renault",
-    "model_name": "Clio Renault Sport"
-  },
-  {
     "id": "4dd0d7bd-3eaa-4dc4-96f3-aec66df9db3b",
     "brand_id": "2e8974f8-fdae-43c6-987d-c9a12d26a428",
     "brand_name": "Renault",
@@ -20865,13 +20592,6 @@
     "brand_name": "Renault",
     "brand_slug": "renault",
     "model_name": "Fluence"
-  },
-  {
-    "id": "5e816b5f-69fe-535c-b456-a7dad3fd1789",
-    "brand_id": "2e8974f8-fdae-43c6-987d-c9a12d26a428",
-    "brand_name": "Renault",
-    "brand_slug": "renault",
-    "model_name": "Fluence Z.E."
   },
   {
     "id": "22032876-5f30-4fda-99e5-14736b62add3",
@@ -21007,13 +20727,6 @@
     "model_name": "Megane"
   },
   {
-    "id": "3fadf590-21f3-40e2-a1d4-2adfd33ce7b7",
-    "brand_id": "2e8974f8-fdae-43c6-987d-c9a12d26a428",
-    "brand_name": "Renault",
-    "brand_slug": "renault",
-    "model_name": "Megane - Cabrio"
-  },
-  {
     "id": "605cf334-ed07-4de8-b3de-691ba5e91a9d",
     "brand_id": "2e8974f8-fdae-43c6-987d-c9a12d26a428",
     "brand_name": "Renault",
@@ -21033,13 +20746,6 @@
     "brand_name": "Renault",
     "brand_slug": "renault",
     "model_name": "Megane Phase II"
-  },
-  {
-    "id": "55f28d57-f478-428f-ae02-4130b24832c9",
-    "brand_id": "2e8974f8-fdae-43c6-987d-c9a12d26a428",
-    "brand_name": "Renault",
-    "brand_slug": "renault",
-    "model_name": "Megane R.S."
   },
   {
     "id": "96203d2c-a9bf-4794-b469-971c83c5a8dc",
@@ -21168,13 +20874,6 @@
     "model_name": "Scenic E-Tech"
   },
   {
-    "id": "cee51b81-a8f1-5616-a2a9-29a205bba4bb",
-    "brand_id": "2e8974f8-fdae-43c6-987d-c9a12d26a428",
-    "brand_name": "Renault",
-    "brand_slug": "renault",
-    "model_name": "Scenic EV"
-  },
-  {
     "id": "4c271884-db3d-4db1-805b-e27c50e9764d",
     "brand_id": "2e8974f8-fdae-43c6-987d-c9a12d26a428",
     "brand_name": "Renault",
@@ -21250,13 +20949,6 @@
     "brand_name": "Renault",
     "brand_slug": "renault",
     "model_name": "Twingo 1998"
-  },
-  {
-    "id": "a0718945-e29f-43bf-a881-1ed1d6b364f0",
-    "brand_id": "2e8974f8-fdae-43c6-987d-c9a12d26a428",
-    "brand_name": "Renault",
-    "brand_slug": "renault",
-    "model_name": "Twingo R.S."
   },
   {
     "id": "6c2554ec-3129-44c9-baec-317c89dee2a5",
@@ -22204,13 +21896,6 @@
     "model_name": "Superb / Scout"
   },
   {
-    "id": "50d0048b-f22a-43c0-9e4f-01c3f55f1a26",
-    "brand_id": "ca6a2c8f-702a-440f-8390-0d1b2ddb3b9c",
-    "brand_name": "Skoda",
-    "brand_slug": "skoda",
-    "model_name": "Superb Scout"
-  },
-  {
     "id": "c4a9caf8-fd16-4fe8-aad8-2fbe59432844",
     "brand_id": "ca6a2c8f-702a-440f-8390-0d1b2ddb3b9c",
     "brand_name": "Skoda",
@@ -22601,13 +22286,6 @@
     "brand_name": "Suzuki",
     "brand_slug": "suzuki",
     "model_name": "Aerio / Liana"
-  },
-  {
-    "id": "cad721f4-31ec-43d2-819f-9a57fccccd18",
-    "brand_id": "13969807-d937-4573-ad59-d1796d1de016",
-    "brand_name": "Suzuki",
-    "brand_slug": "suzuki",
-    "model_name": "Aerio/Liana"
   },
   {
     "id": "0bd8a81d-51d9-4f4d-9e58-817fe823ab28",
@@ -23118,7 +22796,7 @@
     "brand_id": "c6d60903-3c67-47a7-a5b3-b9404c2b17f9",
     "brand_name": "Toyota",
     "brand_slug": "toyota",
-    "model_name": "AURIS"
+    "model_name": "Auris"
   },
   {
     "id": "dbc4836c-10fd-48b8-abaa-cb6c8da1e803",

@@ -1271,6 +1271,18 @@
       "minYear": 2016,
       "maxYear": 2020,
       "isPopular": false
+    },
+    {
+      "id": "grande_panda",
+      "name": "Grande Panda",
+      "badge": "B-Crossover (Elektrikli / Hibrit)",
+      "bodyCategory": "HATCHBACK",
+      "allowedBodyTypes": [
+        "HATCHBACK"
+      ],
+      "minYear": 2025,
+      "maxYear": 2026,
+      "isPopular": false
     }
   ],
   "ford": [
@@ -2346,6 +2358,30 @@
         "MINIVAN"
       ],
       "minYear": 2015,
+      "maxYear": 2026,
+      "isPopular": false
+    },
+    {
+      "id": "ioniq_9",
+      "name": "Ioniq 9",
+      "badge": "Elektrikli SUV (7 koltuk)",
+      "bodyCategory": "SUV",
+      "allowedBodyTypes": [
+        "SUV"
+      ],
+      "minYear": 2025,
+      "maxYear": 2026,
+      "isPopular": false
+    },
+    {
+      "id": "ioniq_3",
+      "name": "Ioniq 3",
+      "badge": "Elektrikli Hatchback",
+      "bodyCategory": "HATCHBACK",
+      "allowedBodyTypes": [
+        "HATCHBACK"
+      ],
+      "minYear": 2026,
       "maxYear": 2026,
       "isPopular": false
     }
@@ -3893,6 +3929,19 @@
       ],
       "minYear": 1990,
       "maxYear": 1999,
+      "isPopular": false
+    },
+    {
+      "id": "ev4",
+      "name": "EV4",
+      "badge": "Elektrikli Sedan / Hatchback",
+      "bodyCategory": "SEDAN",
+      "allowedBodyTypes": [
+        "SEDAN",
+        "HATCHBACK"
+      ],
+      "minYear": 2025,
+      "maxYear": 2026,
       "isPopular": false
     }
   ],
@@ -6618,6 +6667,18 @@
       "id": "atto_2",
       "name": "Atto 2",
       "badge": "Elektrikli SUV",
+      "bodyCategory": "SUV",
+      "allowedBodyTypes": [
+        "SUV"
+      ],
+      "minYear": 2025,
+      "maxYear": 2026,
+      "isPopular": false
+    },
+    {
+      "id": "sealion_7",
+      "name": "Sealion 7",
+      "badge": "D-SUV (Elektrikli)",
       "bodyCategory": "SUV",
       "allowedBodyTypes": [
         "SUV"
@@ -10579,7 +10640,7 @@
       "isPopular": false
     }
   ],
-  "lynk-&-co": [
+  "lynk-and-co": [
     {
       "id": "01",
       "name": "01",
