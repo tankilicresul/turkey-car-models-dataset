@@ -4571,6 +4571,13 @@
     "model_name": "C3 Aircross"
   },
   {
+    "id": "168ae83b-deea-585a-b938-f878de3a3645",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "C3 Picasso"
+  },
+  {
     "id": "1fc6a5ef-bfa7-52e8-844c-9f7dbc73db93",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
@@ -4583,6 +4590,13 @@
     "brand_name": "Citroën",
     "brand_slug": "citroen",
     "model_name": "C4 Cactus"
+  },
+  {
+    "id": "894a22c3-df2b-5a24-a6c5-29ed0774e552",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "C4 Grand Picasso"
   },
   {
     "id": "5cb29ce0-5536-581a-944d-5327f37beb09",
@@ -5115,6 +5129,27 @@
     "brand_name": "Citroën",
     "brand_slug": "citroen",
     "model_name": "Citroen ZX Break"
+  },
+  {
+    "id": "946c34ac-a14a-56cb-9364-a1d9cd3cc10d",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "e-C3"
+  },
+  {
+    "id": "d3be6fe3-6aa4-5ef9-baa8-8531e1bdc6aa",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "e-C4"
+  },
+  {
+    "id": "eecda488-4d02-508e-b0d8-0dadecfa3e3f",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "e-C4 X"
   },
   {
     "id": "6a214d7f-0ce5-5879-8260-7e27167c785a",
@@ -5997,6 +6032,13 @@
     "brand_name": "DS Automobiles",
     "brand_slug": "ds-automobiles",
     "model_name": "DS 9"
+  },
+  {
+    "id": "766ce6f4-b17c-50cf-94e5-73584be3b8a8",
+    "brand_id": "fa3d09eb-3281-42e7-a89e-73a60778bfe1",
+    "brand_name": "DS Automobiles",
+    "brand_slug": "ds-automobiles",
+    "model_name": "No4"
   },
   {
     "id": "147e0ba8-55e8-423e-9915-58c0415a5e4a",
@@ -10374,6 +10416,13 @@
     "model_name": "i20 N"
   },
   {
+    "id": "67c305ef-ffec-5518-a369-ed8e8003a651",
+    "brand_id": "c605d04f-002a-4a35-ae3b-3c5d69f6bb81",
+    "brand_name": "Hyundai",
+    "brand_slug": "hyundai",
+    "model_name": "i20 Troy"
+  },
+  {
     "id": "ab42f68e-5bad-45f7-90ea-690241c5da38",
     "brand_id": "c605d04f-002a-4a35-ae3b-3c5d69f6bb81",
     "brand_name": "Hyundai",
@@ -10449,6 +10498,13 @@
     "brand_name": "Hyundai",
     "brand_slug": "hyundai",
     "model_name": "Ioniq"
+  },
+  {
+    "id": "78db96cb-cde7-5159-90be-d0fd891061de",
+    "brand_id": "c605d04f-002a-4a35-ae3b-3c5d69f6bb81",
+    "brand_name": "Hyundai",
+    "brand_slug": "hyundai",
+    "model_name": "Ioniq 3"
   },
   {
     "id": "6e5804ff-4721-4d08-9b30-40765b00d166",
@@ -15673,6 +15729,13 @@
     "model_name": "Maybach EQS"
   },
   {
+    "id": "fc807b9a-0ab1-5a83-b327-d18b0f73e4e9",
+    "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
+    "brand_name": "Mercedes-Benz",
+    "brand_slug": "mercedes-benz",
+    "model_name": "Maybach S"
+  },
+  {
     "id": "34bfa07f-3215-4fa4-a85a-19b19cea07bd",
     "brand_id": "e9701643-becb-43a8-a35e-e99b030f47d9",
     "brand_name": "Mercedes-Benz",
@@ -19320,6 +19383,13 @@
     "model_name": "e-208"
   },
   {
+    "id": "da7645fe-6c96-5f90-82a9-75b2a569fbf7",
+    "brand_id": "13ff8898-4063-4aad-9375-d88187d61119",
+    "brand_name": "Peugeot",
+    "brand_slug": "peugeot",
+    "model_name": "e-308"
+  },
+  {
     "id": "c3bd4bfe-fe30-5ea4-b1b8-4438025f6d00",
     "brand_id": "13ff8898-4063-4aad-9375-d88187d61119",
     "brand_name": "Peugeot",
@@ -21063,6 +21133,13 @@
     "model_name": "Fluence"
   },
   {
+    "id": "5e816b5f-69fe-535c-b456-a7dad3fd1789",
+    "brand_id": "2e8974f8-fdae-43c6-987d-c9a12d26a428",
+    "brand_name": "Renault",
+    "brand_slug": "renault",
+    "model_name": "Fluence Z.E."
+  },
+  {
     "id": "22032876-5f30-4fda-99e5-14736b62add3",
     "brand_id": "2e8974f8-fdae-43c6-987d-c9a12d26a428",
     "brand_name": "Renault",
@@ -21355,6 +21432,13 @@
     "brand_name": "Renault",
     "brand_slug": "renault",
     "model_name": "Scenic E-Tech"
+  },
+  {
+    "id": "cee51b81-a8f1-5616-a2a9-29a205bba4bb",
+    "brand_id": "2e8974f8-fdae-43c6-987d-c9a12d26a428",
+    "brand_name": "Renault",
+    "brand_slug": "renault",
+    "model_name": "Scenic EV"
   },
   {
     "id": "4c271884-db3d-4db1-805b-e27c50e9764d",

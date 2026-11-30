@@ -111,3 +111,22 @@ BEGIN
         CREATE POLICY "Public read-only" ON catalog_wizard_models FOR SELECT USING (true);
     END IF;
 END $$;
+
+-- Değerleme sunucusu seri ağacı (Otomobil, 2012–2026): marka → seri → alt seri 1 → alt seri 2 → model
+CREATE TABLE IF NOT EXISTS catalog_series_tree (
+    id BIGSERIAL PRIMARY KEY,
+    brand_slug VARCHAR(100) NOT NULL REFERENCES catalog_brands(slug),
+    series VARCHAR(100) NOT NULL,
+    sub_series_1 VARCHAR(100),
+    sub_series_2 VARCHAR(100),
+    model VARCHAR(150),
+    CONSTRAINT unique_series_tree_path UNIQUE NULLS NOT DISTINCT (brand_slug, series, sub_series_1, sub_series_2, model)
+);
+CREATE INDEX IF NOT EXISTS idx_catalog_series_tree_brand_series ON catalog_series_tree(brand_slug, series);
+ALTER TABLE catalog_series_tree ENABLE ROW LEVEL SECURITY;
+DO $$
+BEGIN
+    IF NOT EXISTS (SELECT 1 FROM pg_policies WHERE tablename = 'catalog_series_tree' AND policyname = 'Public read-only') THEN
+        CREATE POLICY "Public read-only" ON catalog_series_tree FOR SELECT USING (true);
+    END IF;
+END $$;
