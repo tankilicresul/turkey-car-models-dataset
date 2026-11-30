@@ -18,6 +18,7 @@ Türkiye otomotiv pazarı, araç değerleme motorları, ekspertiz yazılımları
 
 * **`data/otomobil-seri-agaci-2026.json` / `csv/otomobil-seri-agaci-2026.csv` (yeni):** ST Motors değerleme sunucusunun tanıdığı otomobil yolları, beş basamakta: **marka → seri → alt seri 1 → alt seri 2 → model (paket)**. 2012–2026 model yılları. **21 marka, 2.304 yol** (Audi, BMW, BYD, Chevrolet, Citroën, Dacia, DS Automobiles, Fiat, Ford, Honda, Hyundai, Kia, Mazda, Mercedes-Benz, Mitsubishi, Nissan, Opel, Peugeot, Renault, Seat, Skoda). Boş basamak o seviyenin olmadığını gösterir; model boşsa yol seri düzeyinde biter (ör. Opel Corsa).
 * **Modeller 3.727 → 3.739:** Seri ağacında olup listede olmayan 12 model eklendi (Citroën C3 Picasso, C4 Grand Picasso, e-C3, e-C4, e-C4 X; DS No4; Hyundai i20 Troy, Ioniq 3; Mercedes-Benz Maybach S; Peugeot e-308; Renault Fluence Z.E., Scenic EV).
+* **Temizlik 3.739 → 3.701:** Citroën'de "CITROEN C3" gibi marka önekli 70 kayıt düzeltildi (22'si zaten var olan modelin tekrarıydı, silindi; 47'sinin öneki kaldırıldı; "C-Elysee" ile "C-Elysée" birleştirildi). Alfa Romeo'da iki kez yazılmış 15 model teke indirildi. Artık JSON, CSV ve SQL'deki model sayısı aynı.
 * **SQL:** `catalog_series_tree` tablosu şemaya ve dump'a eklendi (RLS: herkese açık salt okunur). Dump PostgreSQL 16'da hatasız yüklendiği doğrulandı.
 
 ## 🆕 28 Ekim 2026 Güncellemesi: ST Motors Sihirbaz Kataloğu
@@ -36,7 +37,7 @@ Türkiye otomotiv pazarı, araç değerleme motorları, ekspertiz yazılımları
   2. **Arazi, SUV & Pick-up:** C-SUV, D-SUV, 4x4, Şehir Crossover, Pick-up
   3. **Ticari & Kamyonet (Minivan/Panelvan):** Caddy, Doblo, Fiorino, Courier, Transporter, Vito, Custom vb.
   4. **Elektrikli Araçlar (EV):** Togg, Tesla, BYD, Porsche Taycan, BMW i-Serisi, Mercedes EQ vb.
-* ⚡ **3.739 Model & 812 Trim/Motor Paketi:** Motor hacmi (cc), beygir gücü (hp), yakıt türü (*BENZIN, DIZEL, HIBRIT, ELEKTRIK*), şanzıman ve donanım varyantları.
+* ⚡ **3.701 Model & 812 Trim/Motor Paketi:** Motor hacmi (cc), beygir gücü (hp), yakıt türü (*BENZIN, DIZEL, HIBRIT, ELEKTRIK*), şanzıman ve donanım varyantları.
 * 🇹🇷 **Yerli ve Küresel Marka Entegrasyonu:** Togg, Tofaş, Karsan'dan BYD, Jaecoo, Tesla, Chery ve süper spor üreticilerine kadar 101 marka.
 * 💾 **Çoklu Veri Formatı:** İster **JSON**, ister **CSV**, ister **Excel XLSX**, isterseniz **PostgreSQL / Supabase SQL Dump**.
 
@@ -67,7 +68,7 @@ Türkiye otomotiv pazarı, araç değerleme motorları, ekspertiz yazılımları
 │   ├── st-motors-wizard-catalog-2026.json  # Sihirbaz ağacı: tür → marka → model (yıl, kasa, yakıt, vites)
 │   ├── brands.json                         # 101 Marka (slug, menşei, pazar segmenti, logo CDN)
 │   ├── otomobil-seri-agaci-2026.json       # Seri ağacı: marka → seri → alt seri 1 → alt seri 2 → model (2.304 yol)
-│   ├── models.json                         # 3.739 Tekil model ve marka ilişkisi
+│   ├── models.json                         # 3.701 Tekil model ve marka ilişkisi
 │   ├── brand-model-families.json           # 858 Model ailesi (kasa tipleri ve yıl aralığıyla)
 │   └── popular-vehicle-trims.json          # 812 Hazır donanım, motor ve güç paketi
 ├── csv/

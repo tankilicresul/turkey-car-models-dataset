@@ -126,13 +126,6 @@
     "model_name": "145"
   },
   {
-    "id": "dab2409b-d02d-50d9-9c02-386ff52b25f6",
-    "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
-    "brand_name": "Alfa Romeo",
-    "brand_slug": "alfa-romeo",
-    "model_name": "145"
-  },
-  {
     "id": "5ea5f26b-6313-4982-9ffd-de31d5dd7113",
     "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
     "brand_name": "Alfa Romeo",
@@ -140,21 +133,7 @@
     "model_name": "146"
   },
   {
-    "id": "ff78cf07-8b05-5a51-8324-1dcc2ea109b1",
-    "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
-    "brand_name": "Alfa Romeo",
-    "brand_slug": "alfa-romeo",
-    "model_name": "146"
-  },
-  {
     "id": "c5b72c12-6048-425a-8ff5-0858aa44f39a",
-    "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
-    "brand_name": "Alfa Romeo",
-    "brand_slug": "alfa-romeo",
-    "model_name": "147"
-  },
-  {
-    "id": "7eabb1f2-7710-54c0-832e-b196788a8117",
     "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
     "brand_name": "Alfa Romeo",
     "brand_slug": "alfa-romeo",
@@ -175,21 +154,7 @@
     "model_name": "155"
   },
   {
-    "id": "50fafd21-696d-5b1b-89c4-08c76fdb3756",
-    "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
-    "brand_name": "Alfa Romeo",
-    "brand_slug": "alfa-romeo",
-    "model_name": "155"
-  },
-  {
     "id": "2221ddbd-d515-428d-bee6-7c34935bd1c2",
-    "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
-    "brand_name": "Alfa Romeo",
-    "brand_slug": "alfa-romeo",
-    "model_name": "156"
-  },
-  {
-    "id": "f28c33a3-56da-5b4c-abad-9ea797b3d14b",
     "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
     "brand_name": "Alfa Romeo",
     "brand_slug": "alfa-romeo",
@@ -224,13 +189,6 @@
     "model_name": "159"
   },
   {
-    "id": "141a56d7-2d4f-537c-9a71-3533f0818c35",
-    "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
-    "brand_name": "Alfa Romeo",
-    "brand_slug": "alfa-romeo",
-    "model_name": "159"
-  },
-  {
     "id": "375b0c64-fa10-461f-8463-076a815e3008",
     "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
     "brand_name": "Alfa Romeo",
@@ -246,13 +204,6 @@
   },
   {
     "id": "3f3b53e4-6b36-423c-b56f-c18df7af7dd7",
-    "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
-    "brand_name": "Alfa Romeo",
-    "brand_slug": "alfa-romeo",
-    "model_name": "166"
-  },
-  {
-    "id": "7eec1c83-c9c0-5720-883f-155d9336e974",
     "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
     "brand_name": "Alfa Romeo",
     "brand_slug": "alfa-romeo",
@@ -462,13 +413,6 @@
     "model_name": "Giulia"
   },
   {
-    "id": "ede4ad98-12bd-5d25-8129-481f180f28e8",
-    "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
-    "brand_name": "Alfa Romeo",
-    "brand_slug": "alfa-romeo",
-    "model_name": "Giulia"
-  },
-  {
     "id": "37ff3e52-1f51-47f0-95df-7e0a595888b8",
     "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
     "brand_name": "Alfa Romeo",
@@ -505,13 +449,6 @@
   },
   {
     "id": "ebc8aaa0-759d-4225-9bfa-ec43d304f1b2",
-    "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
-    "brand_name": "Alfa Romeo",
-    "brand_slug": "alfa-romeo",
-    "model_name": "Giulietta"
-  },
-  {
-    "id": "4596e08c-633f-5a4b-86bc-2ebe200035ab",
     "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
     "brand_name": "Alfa Romeo",
     "brand_slug": "alfa-romeo",
@@ -560,13 +497,6 @@
     "model_name": "GTV"
   },
   {
-    "id": "39ea2520-e6ba-52ad-8407-f5e4d94bc870",
-    "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
-    "brand_name": "Alfa Romeo",
-    "brand_slug": "alfa-romeo",
-    "model_name": "GTV"
-  },
-  {
     "id": "ee715fbc-8d1e-4273-a059-f50b81f31a1f",
     "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
     "brand_name": "Alfa Romeo",
@@ -574,21 +504,7 @@
     "model_name": "Junior"
   },
   {
-    "id": "8a142fd2-1a58-524c-9b05-fd061dc4b786",
-    "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
-    "brand_name": "Alfa Romeo",
-    "brand_slug": "alfa-romeo",
-    "model_name": "Junior"
-  },
-  {
     "id": "d389bb0b-4a0d-46f9-9854-f73803170efb",
-    "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
-    "brand_name": "Alfa Romeo",
-    "brand_slug": "alfa-romeo",
-    "model_name": "MiTo"
-  },
-  {
-    "id": "73260121-7f20-510a-9723-f09c341cfcd3",
     "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
     "brand_name": "Alfa Romeo",
     "brand_slug": "alfa-romeo",
@@ -644,13 +560,6 @@
     "model_name": "Spider"
   },
   {
-    "id": "60a03aea-077a-5610-83fd-5f61f0dbfbf3",
-    "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
-    "brand_name": "Alfa Romeo",
-    "brand_slug": "alfa-romeo",
-    "model_name": "Spider"
-  },
-  {
     "id": "84790ddc-bf2a-4cf6-93cb-c2cc50f827b3",
     "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
     "brand_name": "Alfa Romeo",
@@ -679,13 +588,6 @@
     "model_name": "Stelvio"
   },
   {
-    "id": "559b3cba-5e7d-5050-83a8-168877e34f95",
-    "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
-    "brand_name": "Alfa Romeo",
-    "brand_slug": "alfa-romeo",
-    "model_name": "Stelvio"
-  },
-  {
     "id": "598f755d-f5ac-46b0-b3a4-3129b07260ba",
     "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
     "brand_name": "Alfa Romeo",
@@ -694,13 +596,6 @@
   },
   {
     "id": "8a78e03c-129a-4d4c-9bb1-0efad852fb87",
-    "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
-    "brand_name": "Alfa Romeo",
-    "brand_slug": "alfa-romeo",
-    "model_name": "Tonale"
-  },
-  {
-    "id": "a4b473b0-5a1b-516c-abae-a615c708d60a",
     "brand_id": "bdf0a7ab-bfdc-4fa2-9048-f671ef0928d5",
     "brand_name": "Alfa Romeo",
     "brand_slug": "alfa-romeo",
@@ -4515,11 +4410,32 @@
     "model_name": "Voyager"
   },
   {
+    "id": "622dba7d-af11-43a2-9f9b-eebb9560051b",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "2CV"
+  },
+  {
     "id": "bde74168-ce67-5f1f-b2e1-e07361546a1e",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
     "model_name": "Ami"
+  },
+  {
+    "id": "c83fd96b-7816-4072-b12f-d7358f5d2ae5",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "AX"
+  },
+  {
+    "id": "1760006f-21c7-41f6-981a-55b835fdd682",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Axel"
   },
   {
     "id": "4c80d601-c140-55c1-a46b-5c6dbde6bc71",
@@ -4529,6 +4445,13 @@
     "model_name": "Berlingo"
   },
   {
+    "id": "b498db8d-8393-4c1d-ba9c-0a9aa18f242c",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Berlingo X-TR"
+  },
+  {
     "id": "0e054fac-23da-5702-b010-dd4b3b010a60",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
@@ -4536,11 +4459,32 @@
     "model_name": "BX"
   },
   {
+    "id": "5bf6e56b-bbeb-4384-b759-d54fc6b0eb35",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "BX Break"
+  },
+  {
+    "id": "aa443b5b-c5e4-4d30-9bb6-3e5b26b0363c",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "C-Crosser"
+  },
+  {
     "id": "209dd3f9-0e43-5e19-8978-0232a82b9c72",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
     "model_name": "C-Elysée"
+  },
+  {
+    "id": "7f8a0a33-d908-4c24-bb8a-df893ce1032b",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "C-Zero"
   },
   {
     "id": "3fadfdd7-62af-5cd9-91d8-a5e0a3bfca66",
@@ -4555,6 +4499,13 @@
     "brand_name": "Citroën",
     "brand_slug": "citroen",
     "model_name": "C2"
+  },
+  {
+    "id": "d1bc3467-3ea5-4a6a-90dd-170fa2e012d1",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "C2 VTS"
   },
   {
     "id": "1d8cc74a-d83c-56c0-ba27-fce6ad74433c",
@@ -4578,11 +4529,32 @@
     "model_name": "C3 Picasso"
   },
   {
+    "id": "6d5f6ecc-1e04-448e-ab09-06f915e8a616",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "C3 Pluriel"
+  },
+  {
+    "id": "fb336e98-ee96-4463-957c-3ef5a8f09bc1",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "C3 X-TR"
+  },
+  {
     "id": "1fc6a5ef-bfa7-52e8-844c-9f7dbc73db93",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
     "model_name": "C4"
+  },
+  {
+    "id": "5250eee0-71dc-4fbd-8c34-0310260e590b",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "C4 Aircross"
   },
   {
     "id": "e147dd11-6b30-5559-b993-48faa67869bf",
@@ -4627,6 +4599,34 @@
     "model_name": "C5 Aircross"
   },
   {
+    "id": "57990282-2aab-4d3c-b1d0-cc07289fc3c0",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "C5 Crosstourer"
+  },
+  {
+    "id": "5cffacb1-2a3b-4f3f-932b-e74cc5e2f845",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "C5 Tourer"
+  },
+  {
+    "id": "526de0a7-4864-4ebe-aa8a-ab077459df6c",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "C5 X"
+  },
+  {
+    "id": "94c40310-6344-4869-a94a-91938718a141",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "C6"
+  },
+  {
     "id": "e8eb18da-6d68-54c5-a4ee-c7cdffff2210",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
@@ -4641,494 +4641,88 @@
     "model_name": "Citren Traction 11L Faux"
   },
   {
-    "id": "622dba7d-af11-43a2-9f9b-eebb9560051b",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN 2CV"
-  },
-  {
-    "id": "96326c8a-f429-4130-beeb-124d13d49e34",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN AMI"
-  },
-  {
-    "id": "c83fd96b-7816-4072-b12f-d7358f5d2ae5",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN AX"
-  },
-  {
-    "id": "1760006f-21c7-41f6-981a-55b835fdd682",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Axel"
-  },
-  {
-    "id": "ed5e4872-0489-405b-80f6-6a6cba34d3cf",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Berlingo"
-  },
-  {
-    "id": "b498db8d-8393-4c1d-ba9c-0a9aa18f242c",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Berlingo X-TR"
-  },
-  {
-    "id": "f2b831d7-189d-41c6-b663-43a4689b5a5b",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN BX"
-  },
-  {
-    "id": "5bf6e56b-bbeb-4384-b759-d54fc6b0eb35",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN BX Break"
-  },
-  {
-    "id": "aa443b5b-c5e4-4d30-9bb6-3e5b26b0363c",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN C-Crosser"
-  },
-  {
-    "id": "825465b5-82a4-40e8-8e80-6b196c6badf3",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "Citroen C-Elysee"
-  },
-  {
-    "id": "7f8a0a33-d908-4c24-bb8a-df893ce1032b",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "Citroen C-Zero"
-  },
-  {
-    "id": "d456685e-8dc5-433c-b44e-7614445e012c",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN C1"
-  },
-  {
-    "id": "78184052-40ef-464f-8369-b5ecf3fb18a2",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN C2"
-  },
-  {
-    "id": "d1bc3467-3ea5-4a6a-90dd-170fa2e012d1",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN C2 VTS"
-  },
-  {
-    "id": "f369ea40-d877-4318-9480-c5b8b1380a31",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN C3"
-  },
-  {
-    "id": "3feefe83-1521-4ebd-98aa-126fdacb20db",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "Citroen C3 Aircross"
-  },
-  {
-    "id": "a6fda99d-2849-40ab-a5ff-5f46ddc85034",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "Citroen C3 Picasso"
-  },
-  {
-    "id": "6d5f6ecc-1e04-448e-ab09-06f915e8a616",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN C3 Pluriel"
-  },
-  {
-    "id": "fb336e98-ee96-4463-957c-3ef5a8f09bc1",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN C3 X-TR"
-  },
-  {
-    "id": "90ee6fe8-8439-4a61-a388-37b7f92d78ab",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "Citroen C4"
-  },
-  {
-    "id": "5250eee0-71dc-4fbd-8c34-0310260e590b",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN C4 Aircross"
-  },
-  {
-    "id": "eb014507-389b-4c40-8f35-2c1534a78abd",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN C4 Cactus"
-  },
-  {
-    "id": "f07d25a4-49ec-429e-8445-7b35def275c2",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "Citroen C4 Picasso"
-  },
-  {
-    "id": "98c36e52-ca84-4c99-afc5-93481778762a",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "Citroen C4 X"
-  },
-  {
-    "id": "622c150d-8c57-44f8-a9d8-0d494c118316",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN C5"
-  },
-  {
-    "id": "0fa18424-8f8a-4df7-9dd2-99b7d2a089a9",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "Citroen C5 Aircross"
-  },
-  {
-    "id": "57990282-2aab-4d3c-b1d0-cc07289fc3c0",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN C5 Crosstourer"
-  },
-  {
-    "id": "5cffacb1-2a3b-4f3f-932b-e74cc5e2f845",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN C5 Tourer"
-  },
-  {
-    "id": "526de0a7-4864-4ebe-aa8a-ab077459df6c",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN C5 X"
-  },
-  {
-    "id": "94c40310-6344-4869-a94a-91938718a141",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "Citroen C6"
-  },
-  {
-    "id": "e2104880-a3b0-40c6-8fe2-03479c047a86",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "Citroen C8"
-  },
-  {
     "id": "11614516-7d1a-4935-8d07-2aef3d04ff71",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
-    "model_name": "CITROEN CX"
+    "model_name": "CX"
   },
   {
     "id": "b493315d-05b2-4af4-bd85-e5d5cca7887f",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
-    "model_name": "Citroen CX Break"
+    "model_name": "CX Break"
   },
   {
     "id": "a57a7ffd-1bf8-420c-9132-6a8713d6b8d0",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
-    "model_name": "CITROEN DS 3"
+    "model_name": "DS 3"
   },
   {
     "id": "57c25abe-71ef-49d8-ae58-43b900b98230",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
-    "model_name": "CITROEN DS19"
+    "model_name": "DS19"
   },
   {
     "id": "ca2eccbb-86ec-4573-b1e0-7a86ea37a205",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
-    "model_name": "CITROEN DS19 Cabrio"
+    "model_name": "DS19 Cabrio"
   },
   {
     "id": "f646ddb2-5cf8-4974-854b-6bc40c3bdcee",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
-    "model_name": "CITROEN DS21"
+    "model_name": "DS21"
   },
   {
     "id": "ebe6db32-d70c-4bce-af33-7fec48d9dd99",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
-    "model_name": "CITROEN DS21 Cabrio"
+    "model_name": "DS21 Cabrio"
   },
   {
     "id": "7e3b9af5-4c24-4dea-8033-875dc0a68480",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
-    "model_name": "CITROEN DS23"
+    "model_name": "DS23"
   },
   {
     "id": "91e88670-92f0-4680-8bfb-74614ef0759d",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
-    "model_name": "CITROEN DS23 Break"
+    "model_name": "DS23 Break"
   },
   {
     "id": "f3c5512f-c98d-4c50-93fd-d9aa948dd6e1",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
-    "model_name": "CITROEN DS4"
+    "model_name": "DS4"
   },
   {
     "id": "7ce3aa66-9e8c-42f0-ac2f-77d154dea298",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
-    "model_name": "CITROEN DS5"
+    "model_name": "DS5"
   },
   {
     "id": "64b2e212-24e0-4ccd-b39d-3df0812dc841",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
-    "model_name": "CITROEN Dyane"
-  },
-  {
-    "id": "8b13846e-7237-4be7-acea-6f916f2d6bd2",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN E-Mehari"
-  },
-  {
-    "id": "120313b4-eb62-45aa-a4ac-89978cc17f93",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Evasion"
-  },
-  {
-    "id": "23d287b3-6c73-4ab0-a9c7-8583e75cc81c",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Grand C4 Picasso"
-  },
-  {
-    "id": "5397d3fb-8a67-48fc-800b-6ff85019b83b",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN LNA"
-  },
-  {
-    "id": "e071b668-a07c-4db0-9f2e-0dd08e069b56",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Nemo"
-  },
-  {
-    "id": "325ace89-3f6f-4190-a3dd-9bb8a4bd48d9",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Saxo"
-  },
-  {
-    "id": "a4128018-faa3-4ab5-84bd-011823e7775f",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Saxo VTS"
-  },
-  {
-    "id": "028277db-0bdd-4f24-b8a2-688874f54fc4",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN SM"
-  },
-  {
-    "id": "357a3707-78ae-44a9-a3db-56425e816963",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN SM Presidential"
-  },
-  {
-    "id": "356c9a1f-108f-40cc-9835-ac3ef81324c7",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Traction 11B Cabrio"
-  },
-  {
-    "id": "4c22bd76-8f98-4ace-8760-fe645eed8d37",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Traction 11B Family"
-  },
-  {
-    "id": "9810fac8-863e-40dc-9a7c-e4cee4265bc7",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Traction 15"
-  },
-  {
-    "id": "a5773db5-a34e-445b-821d-374d9abc58e4",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Traction 15 G"
-  },
-  {
-    "id": "82d8d219-e242-4d97-a00c-2b4b41b74e2b",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "Citroen Traction 7"
-  },
-  {
-    "id": "64c86198-9c8b-4ab6-92df-9677fded8129",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Traction 7 S"
-  },
-  {
-    "id": "9aaab63a-c3c1-4c29-9946-abb3a76ebefd",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Visa"
-  },
-  {
-    "id": "387043c3-a5c4-4cf6-b3e1-a529f56ec453",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "Citroen Visa Decapotable"
-  },
-  {
-    "id": "7d3eb33e-ad35-49a7-ab93-0b9f09c50d79",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Xantia"
-  },
-  {
-    "id": "57dfb383-c7a8-438f-a78f-202a6c711ea2",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Xantia Break"
-  },
-  {
-    "id": "c182d267-6243-47cc-9afc-022fb1125507",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN XM"
-  },
-  {
-    "id": "b69cef29-21ee-4b64-a6e5-d062cdf59e8e",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN XM Break"
-  },
-  {
-    "id": "252f9fea-8e25-4edd-927d-9f6fe5deaeff",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Xsara"
-  },
-  {
-    "id": "6b5e7bd7-28a3-46f3-8753-09d8ab61d83b",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "Citroen Xsara Break"
-  },
-  {
-    "id": "770d0e42-2bbd-40b6-ac2f-4a5a8e304db9",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Xsara Picasso"
-  },
-  {
-    "id": "6bb8ea22-4d92-4fc7-a9f1-aa13dba8fabd",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN Xsara VTS"
-  },
-  {
-    "id": "0137ace4-a201-47d6-9879-126593b0271f",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "CITROEN ZX"
-  },
-  {
-    "id": "7038c924-eedd-4663-aeeb-e09876d14b57",
-    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
-    "brand_name": "Citroën",
-    "brand_slug": "citroen",
-    "model_name": "Citroen ZX Break"
+    "model_name": "Dyane"
   },
   {
     "id": "946c34ac-a14a-56cb-9364-a1d9cd3cc10d",
@@ -5152,11 +4746,25 @@
     "model_name": "e-C4 X"
   },
   {
+    "id": "8b13846e-7237-4be7-acea-6f916f2d6bd2",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "E-Mehari"
+  },
+  {
     "id": "6a214d7f-0ce5-5879-8260-7e27167c785a",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
     "model_name": "Evasion"
+  },
+  {
+    "id": "23d287b3-6c73-4ab0-a9c7-8583e75cc81c",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Grand C4 Picasso"
   },
   {
     "id": "4dd65933-fe70-4372-b6bd-820dd39bafa3",
@@ -5180,6 +4788,13 @@
     "model_name": "Jumpy"
   },
   {
+    "id": "5397d3fb-8a67-48fc-800b-6ff85019b83b",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "LNA"
+  },
+  {
     "id": "12b857ba-a5c6-5a76-ba9b-8fac202e59fb",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
@@ -5194,11 +4809,95 @@
     "model_name": "Saxo"
   },
   {
+    "id": "a4128018-faa3-4ab5-84bd-011823e7775f",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Saxo VTS"
+  },
+  {
+    "id": "028277db-0bdd-4f24-b8a2-688874f54fc4",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "SM"
+  },
+  {
+    "id": "357a3707-78ae-44a9-a3db-56425e816963",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "SM Presidential"
+  },
+  {
+    "id": "356c9a1f-108f-40cc-9835-ac3ef81324c7",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Traction 11B Cabrio"
+  },
+  {
+    "id": "4c22bd76-8f98-4ace-8760-fe645eed8d37",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Traction 11B Family"
+  },
+  {
+    "id": "9810fac8-863e-40dc-9a7c-e4cee4265bc7",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Traction 15"
+  },
+  {
+    "id": "a5773db5-a34e-445b-821d-374d9abc58e4",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Traction 15 G"
+  },
+  {
+    "id": "82d8d219-e242-4d97-a00c-2b4b41b74e2b",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Traction 7"
+  },
+  {
+    "id": "64c86198-9c8b-4ab6-92df-9677fded8129",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Traction 7 S"
+  },
+  {
+    "id": "9aaab63a-c3c1-4c29-9946-abb3a76ebefd",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Visa"
+  },
+  {
+    "id": "387043c3-a5c4-4cf6-b3e1-a529f56ec453",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Visa Decapotable"
+  },
+  {
     "id": "12312aa9-fe1a-503f-aa60-c86fde7dc416",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
     "model_name": "Xantia"
+  },
+  {
+    "id": "57dfb383-c7a8-438f-a78f-202a6c711ea2",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Xantia Break"
   },
   {
     "id": "8494da70-f919-51a2-9c32-38d7feac1204",
@@ -5208,6 +4907,13 @@
     "model_name": "XM"
   },
   {
+    "id": "b69cef29-21ee-4b64-a6e5-d062cdf59e8e",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "XM Break"
+  },
+  {
     "id": "a1f41ab8-7d21-5e3b-b155-6ef7236ec620",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
@@ -5215,11 +4921,39 @@
     "model_name": "Xsara"
   },
   {
+    "id": "6b5e7bd7-28a3-46f3-8753-09d8ab61d83b",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Xsara Break"
+  },
+  {
+    "id": "770d0e42-2bbd-40b6-ac2f-4a5a8e304db9",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Xsara Picasso"
+  },
+  {
+    "id": "6bb8ea22-4d92-4fc7-a9f1-aa13dba8fabd",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "Xsara VTS"
+  },
+  {
     "id": "a6ab5522-30d7-572c-b692-8a7ec0da7f65",
     "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
     "brand_name": "Citroën",
     "brand_slug": "citroen",
     "model_name": "ZX"
+  },
+  {
+    "id": "7038c924-eedd-4663-aeeb-e09876d14b57",
+    "brand_id": "a73f581a-eb84-489f-b896-3389ee900d0d",
+    "brand_name": "Citroën",
+    "brand_slug": "citroen",
+    "model_name": "ZX Break"
   },
   {
     "id": "31c872af-ff18-4d35-85a7-40cde4b8c5bd",
